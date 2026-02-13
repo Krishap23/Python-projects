@@ -304,7 +304,7 @@ def main():
     
     # Footer
     st.markdown("---")
-    st.markdown("Made with ❤️ using Streamlit")
+    st.markdown("Made by Krisha Pithadiya using Streamlit")
 
 
 if __name__ == "__main__":
